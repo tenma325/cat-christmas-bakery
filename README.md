@@ -40,6 +40,12 @@ and also, technically, the landlord.
   matches the original by SHA-256 digest.
 - `LICENSE` — MIT license for the code in this repository.
 
+## Opening hours
+
+Strictly after midnight, strictly before dawn, and strictly a
+secret. If the kitchen smells of warm cookies at 3 a.m., no
+questions are asked and the cat was never there.
+
 ## Running it
 
 ```bash
