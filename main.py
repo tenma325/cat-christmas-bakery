@@ -46,6 +46,11 @@ def deliver_picture(source: Path = ARTWORK_PATH, target: Path = OUTPUT_PATH) -> 
     return target
 
 
+def baker_description() -> str:
+    """Describe the staff member running the entire night shift."""
+    return "one ginger tabby, one tiny Santa hat, zero supervisors"
+
+
 def copies_match(source: Path = ARTWORK_PATH, target: Path = OUTPUT_PATH) -> bool:
     """Confirm the delivered picture and the original are identical."""
     return digest_of(source.read_bytes()) == digest_of(target.read_bytes())
@@ -59,6 +64,7 @@ def main() -> None:
     print(f"delivered {written} ({len(blob)} bytes, sha256 {digest_of(blob)[:16]}...)")
     print(f"identical to the bundled picture: {copies_match()}")
     print(f"tonight at the bakery: {', '.join(tonight_menu())}")
+    print(f"staff on duty: {baker_description()}")
 
 
 if __name__ == "__main__":
